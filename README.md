@@ -115,10 +115,11 @@ I work across the full product lifecycle — architecture, leading development t
 <summary><b>💊&nbsp; MediMate</b></summary>
 <br>
 <table>
-  <tr><td width="120"><b>Overview</b></td><td><b>WhatsApp-first pharmacy commerce & AI ordering.</b> A multi-tenant SaaS where customers order by text, voice note or prescription photo. A tool-calling AI agent checks live stock and prices and builds the cart, while pharmacists approve prescriptions and substitutions.</td></tr>
+  <tr><td width="120"><b>Overview</b></td><td><b>Healthcare operations platform on WhatsApp.</b> A multi-tenant SaaS connecting patients with pharmacies, hospitals, clinics and diagnostic labs through one WhatsApp number, with a separate portal for each provider and one for patients. A tool-calling AI agent answers in English and Urdu, checks live stock, reads prescriptions and hands clinical questions to staff. It also covers OPD token queues with turn alerts, appointments, lab reports and pharmacist-reviewed orders. Clinical decisions always stay with doctors, pathologists and pharmacists.</td></tr>
+  <tr><td width="120"><b>Status</b></td><td>Pharmacies live · Hospitals and clinics in early access · Diagnostic labs coming soon</td></tr>
   <tr><td width="120"><b>Stack</b></td><td><code>Next.js</code> <code>NestJS</code> <code>FastAPI</code> <code>MongoDB</code> <code>Redis</code> <code>BullMQ</code> <code>MCP</code></td></tr>
   <tr><td width="120"><b>Role</b></td><td>Product Owner, Architect & Full-Stack / AI Engineer</td></tr>
-  <tr><td width="120"><b>Details</b></td><td><a href="https://mzeeshanshahid.com/projects/MediMate">View case study →</a></td></tr>
+  <tr><td width="120"><b>Details</b></td><td><a href="https://medimate.si">Visit website →</a> &nbsp;·&nbsp; <a href="https://mzeeshanshahid.com/projects/MediMate">View case study →</a></td></tr>
 </table>
 </details>
 
